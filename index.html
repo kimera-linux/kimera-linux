@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Kimera Linux — a Linux distribution in development, built around customization and control.">
+  <title>Kimera Linux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kimera Linux home"><span class="brand-mark">K</span><span>KIMERA LINUX</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#install">Installation</a>
+      <a href="#status">Status</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow"><span class="status-dot"></span> IN DEVELOPMENT</div>
+      <h1>Your system.<br><span>Your rules.</span></h1>
+      <p class="hero-copy">Kimera Linux is an independent Linux distribution project focused on customization, choice, and control.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#status">Project status <span aria-hidden="true">→</span></a>
+        <a class="button secondary" href="#about">Explore Kimera</a>
+      </div>
+      <div class="hero-terminal" aria-label="Example terminal output">
+        <div class="terminal-bar"><i></i><i></i><i></i><span>kimera — terminal</span></div>
+        <pre><span class="prompt">kimera@live</span>:~$ fetch
+      K
+     K I M E R A
+
+OS:          Kimera Linux
+Architecture: x86_64
+Kernel:      Linux
+Status:      Building...</pre>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><span>01 / ABOUT</span><h2>A system built<br>with intention.</h2></div>
+      <p class="section-copy">Kimera starts with the Linux kernel and builds an operating system around it. The project is being developed from a Gentoo workstation, with its own tools, installation workflow, and identity.</p>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><span>02 / DESIGN</span><h2>Designed around choice.</h2></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-number">01</div><h3>Choose your init</h3><p>Planned support for systemd, OpenRC, and a user-configurable custom init.</p></article>
+        <article class="feature-card"><div class="feature-number">02</div><h3>Two install paths</h3><p>A guided TUI installer or a fully manual DIY installation.</p></article>
+        <article class="feature-card"><div class="feature-number">03</div><h3>Package tools</h3><p><code>goi</code> is planned as the official package manager, alongside community packages through <code>cpkgs</code>.</p></article>
+        <article class="feature-card"><div class="feature-number">04</div><h3>Your environment</h3><p>Support for both Xorg and Wayland is part of the project direction.</p></article>
+      </div>
+      <p class="small-note">These are project goals, not claims that the features are already implemented.</p>
+    </section>
+
+    <section class="section install-section" id="install">
+      <div class="section-heading"><span>03 / INSTALLATION</span><h2>Two ways to install.</h2></div>
+      <div class="install-grid">
+        <article><span class="tag">GUIDED</span><h3>TUI installer</h3><p>A guided terminal interface for users who want an assisted installation.</p><code>go-tui</code></article>
+        <article><span class="tag">MANUAL</span><h3>DIY installation</h3><p>A hands-on installation path where the user configures the system manually.</p><code>godiy</code></article>
+      </div>
+    </section>
+
+    <section class="section status-section" id="status">
+      <div class="section-heading"><span>04 / PROJECT STATUS</span><h2>Under construction.</h2></div>
+      <p class="section-copy">Kimera Linux is in its early development stage. The first milestone is a minimal x86_64 system that can boot in a virtual machine.</p>
+      <div class="status-line"><span class="status-dot"></span><strong>Early development</strong><span>Downloads are not available yet.</span></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">K</span><span>KIMERA LINUX</span></a><p>Independent project · Built with Linux</p><p class="copyright">© <span id="year">2026</span> Kimera Linux</p></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
